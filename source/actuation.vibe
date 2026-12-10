@@ -1,0 +1,72 @@
+import "vibe:0.1/math" as math;
+requires [capability("capability.invoke")];
+
+// unsw-canberra-reid-campus building actuation. Clips: entry_portal_doors_open_close, ventilation_or_sun_louvre_track, lecture_hall_lighting.
+// Triggers: trigger_portal_enter_foyer, trigger_hackathon_demo_mode, trigger_story_capsule_anchor, trigger_dusk_architectural_lighting, trigger_steward_charter_inspect.
+
+pure fn clamp(x: f64, lo: f64, hi: f64) -> f64 {
+    if x < lo { return lo; }
+    if x > hi { return hi; }
+    return x;
+}
+
+pure fn on_spawn(terrain_y: f64, epoch_year: f64) {
+    return {
+        entity_iri: "https://qualia.poiesis.org/entities/unsw-canberra-reid-campus",
+        domain: "made_world",
+        grounded_datum_y_m: terrain_y,
+        mechanism_state: "entry_closed",
+        epoch_year: clamp(epoch_year, 2013.0, 2026.0),
+        non_violent: true
+    };
+}
+
+pure fn on_tick(time_s: f64, wind_ms: f64, sun_elev: f64) {
+    let two_pi = 6.283185307179586;
+    let louvre = 0.5 + 0.5 * math.sin(two_pi * 0.05 * time_s);
+    let dusk = if sun_elev < 0.15 { 1.0 } else { 0.0 };
+    return {
+        clip_entry_portal_doors_open_close: 0.0,
+        clip_ventilation_or_sun_louvre_track: louvre,
+        clip_lecture_hall_lighting: dusk,
+        morph_NightWindowWarmGlow: dusk,
+        wind_ms: clamp(wind_ms, 0.0, 20.0)
+    };
+}
+
+pure fn on_trigger(trigger_id: f64, distance_m: f64) {
+    let proximity = if distance_m < 12.0 { 1.0 } else { 0.0 };
+    return {
+        trigger_id: trigger_id,
+        trigger_portal_enter_foyer: proximity,
+        trigger_story_capsule_anchor: if distance_m < 3.0 { 1.0 } else { 0.0 },
+        trigger_hackathon_demo_mode: if trigger_id > 1.5 { 1.0 } else { 0.0 },
+        trigger_dusk_architectural_lighting: 0.0,
+        trigger_steward_charter_inspect: if distance_m < 2.0 { 1.0 } else { 0.0 },
+        non_violent: true
+    };
+}
+
+pure fn on_macro(macro_id: f64, epoch_01: f64) {
+    return {
+        macro_id: macro_id,
+        epoch_01: clamp(epoch_01, 0.0, 1.0),
+        historical_epoch_blend: clamp(epoch_01, 0.0, 1.0)
+    };
+}
+
+pure fn summarize_observation(load_01: f64, visitors: f64) {
+    return {
+        entity_iri: "https://qualia.poiesis.org/entities/unsw-canberra-reid-campus",
+        asset_class: "prop_structure",
+        load_01: clamp(load_01, 0.0, 1.0),
+        visitor_count: visitors,
+        summary: "unsw-canberra-reid-campus foyer addressable; SKL2 doors, EONT triggers, and GTOP sockets are live"
+    };
+}
+
+let sample_spawn = on_spawn(0.0, 2024.0);
+let sample_tick = on_tick(1.2, 2.0, 0.4);
+let sample_trigger = on_trigger(1.0, 6.0);
+let sample_macro = on_macro(1.0, 0.6);
+let sample_summary = summarize_observation(0.4, 3.0);
