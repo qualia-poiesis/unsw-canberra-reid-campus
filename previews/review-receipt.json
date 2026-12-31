@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 232128,
-    "path": "\\\\?\\C:\\github\\poiesis\\unsw-canberra-reid-campus\\dist\\unsw-canberra-reid-campus.10d",
+    "path": "\\/?/<workspace>/poiesis/unsw-canberra-reid-campus/dist/unsw-canberra-reid-campus.10d",
     "sha256": "5e863a1048b329b28d1a14ff6655be5e86443ed5850e6cc19259d18fb44735ff"
   },
   "textures": {
