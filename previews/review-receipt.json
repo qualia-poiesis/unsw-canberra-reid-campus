@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      183.75,
+      187.40870666503906,
       8.680000305175781,
-      183.75
+      187.40870666503906
     ],
     "bounds_min": [
-      -183.75,
-      0.0,
-      -183.75
+      -187.40870666503906,
+      -0.01589583232998848,
+      -187.40870666503906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 733.4778442382812,
+    "camera_distance": 748.0786743164062,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      4.340000152587891,
+      4.332052230834961,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 733.4778442382812,
+    "requested_camera_distance": 748.0786743164062,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 13648,
-    "vertex_count": 6962,
+    "triangle_count": 58416,
+    "vertex_count": 29346,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 232128,
-    "path": "\\/?/<workspace>/poiesis/unsw-canberra-reid-campus/dist/unsw-canberra-reid-campus.10d",
-    "sha256": "5e863a1048b329b28d1a14ff6655be5e86443ed5850e6cc19259d18fb44735ff"
+    "bytes": 821824,
+    "path": "\\\\?\\C:\\github\\poiesis\\unsw-canberra-reid-campus\\dist\\unsw-canberra-reid-campus.10d",
+    "sha256": "c1de3ffb1a7ba7e849357007ec822c17bbe633af51d5136ab4d40da646dcc960"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/unsw-canberra-reid-campus.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\unsw-canberra-reid-campus\\dist\\unsw-canberra-reid-campus.hmc",
+    "hmc_sha256": "a77ed1ac7c8decc506b78dbb7c8ef6e9099efb055c8d2a471f0b44639f79faa7",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 218089,
-      "camera_distance_applied": 733.4778442382812,
-      "camera_distance_requested": 733.4778442382812,
+      "bytes": 682782,
+      "camera_distance_applied": 748.0786743164062,
+      "camera_distance_requested": 748.0786743164062,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        4.340000152587891,
+        4.332052230834961,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "8add66e049c7f41b8fc0d536d6cdee6a99c7fb9397051f68a2c6b42e683f2d4a",
-      "width": 2048
+      "height": 768,
+      "sha256": "06c368a0e43dd0d6d9ebadd32f0f12e1a3934a684d5066b447a8ed871f6a8d92",
+      "width": 768
     },
     {
-      "bytes": 164474,
-      "camera_distance_applied": 733.4778442382812,
-      "camera_distance_requested": 733.4778442382812,
+      "bytes": 674659,
+      "camera_distance_applied": 748.0786743164062,
+      "camera_distance_requested": 748.0786743164062,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        4.340000152587891,
+        4.332052230834961,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "d33fbbd582102b6c493ef5d85e53f5ac681f54fdc0cbf5f6a8772b659fd99b9b",
-      "width": 2048
+      "height": 768,
+      "sha256": "8031bfd724e761f2dc4cb56c08a15daf684e12f0d6ee162b04531d35c3c695f7",
+      "width": 768
     },
     {
-      "bytes": 163405,
-      "camera_distance_applied": 733.4778442382812,
-      "camera_distance_requested": 733.4778442382812,
+      "bytes": 674823,
+      "camera_distance_applied": 748.0786743164062,
+      "camera_distance_requested": 748.0786743164062,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        4.340000152587891,
+        4.332052230834961,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "880c060ecb898d96ba667dd561021878f90399f970e1d06904af085e26ab1e7a",
-      "width": 2048
+      "height": 768,
+      "sha256": "a5be382fa1aac65b16761ea421dfea62f4c0be5ed0b8ae97b354419125be79c7",
+      "width": 768
     }
   ]
 }
