@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 821824,
-    "path": "\\\\?\\C:\\github\\poiesis\\unsw-canberra-reid-campus\\dist\\unsw-canberra-reid-campus.10d",
+    "path": "unsw-canberra-reid-campus/dist/unsw-canberra-reid-campus.10d",
     "sha256": "c1de3ffb1a7ba7e849357007ec822c17bbe633af51d5136ab4d40da646dcc960"
   },
   "textures": {
     "asset_key": "outputs/unsw-canberra-reid-campus.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\unsw-canberra-reid-campus\\dist\\unsw-canberra-reid-campus.hmc",
+    "hmc_path": "unsw-canberra-reid-campus/dist/unsw-canberra-reid-campus.hmc",
     "hmc_sha256": "a77ed1ac7c8decc506b78dbb7c8ef6e9099efb055c8d2a471f0b44639f79faa7",
     "requested": 0,
     "resident": 0
